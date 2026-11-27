@@ -248,9 +248,6 @@ button:focus-visible,[role=button]:focus-visible{outline:3px solid #b3204f;outli
 #audioHelp p{margin-bottom:8px}
 #audioHelp button{font-weight:800;text-decoration:underline;padding:6px 8px}
 #audioHelp audio{display:block;width:100%;height:44px;margin-top:8px}
-#openHelp{max-width:350px;font-size:13px;color:#805566;line-height:1.6;margin-top:12px}
-#openHelp summary{cursor:pointer;padding:10px;min-height:44px;text-decoration:underline}
-#openHelp p{padding:4px 12px}
 #tcap{padding:0 16px;bottom:max(9%,calc(env(safe-area-inset-bottom) + 24px))}
 @media(max-width:640px){
   html,body{font-size:18px}
@@ -298,7 +295,7 @@ button:focus-visible,[role=button]:focus-visible{outline:3px solid #b3204f;outli
       <svg viewBox="0 0 100 90" width="130"><defs><radialGradient id="hg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffb3d1"/><stop offset=".6" stop-color="#ff4d94"/><stop offset="1" stop-color="#e0176f"/></radialGradient></defs><path d="M50 85C10 55 0 35 0 22 0 9 10 0 24 0c10 0 20 6 26 15C56 6 66 0 76 0c14 0 24 9 24 22 0 13-10 33-50 63z" fill="url(#hg)"/><ellipse cx="28" cy="20" rx="10" ry="6" fill="#fff" opacity=".45" transform="rotate(-30 28 20)"/></svg>
     </button>
     <p class="small rv">tap the heart, <span class="nick">Goluu</span> · sound on ♫</p>
-    <details id="openHelp"><summary>Opening from WhatsApp?</summary><p>Download this file and open it in a full browser, not a document preview. Then tap the heart or the Play button. On Android, choose Chrome if offered. If your iPhone only shows a file preview, ask for a hosted website link and open it in Safari. A preview may block music and interactions.</p></details>
+
   </div>
 </section>
 
@@ -719,5 +716,6 @@ addEventListener('pagehide', () => { musicAttempt++; playPending = false; bgm.pa
 addEventListener('pageshow', e => { if (e.persisted && wantsMusic) startMusic(); });
 
 </script>
-</body>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61062c31fe61397',t:'MTc5NTc3NDY3NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a61062c31fe61397',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
